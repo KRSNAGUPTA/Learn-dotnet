@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Blazor-#1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2366aaaaa172382d5362bf04b536921d1a4a62fb")]
 [assembly: System.Reflection.AssemblyProductAttribute("Blazor-#1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Blazor-#1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
